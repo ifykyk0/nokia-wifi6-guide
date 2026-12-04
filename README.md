@@ -20,6 +20,7 @@ rejected with SOAP Fault **9005**.
 - [Tested setup](#tested-setup)
 - [Why a config file instead of SetParameterValues](#why-a-config-file-instead-of-setparametervalues)
 - [How it works](#how-it-works)
+- [Screenshots](#screenshots)
 - [Requirements](#requirements)
 - [Exact sequence](#exact-sequence)
 - [The CFG package format](#the-cfg-package-format)
@@ -109,6 +110,34 @@ node and is not subject to the WLAN parameter write block.
    Wi-Fi 6 enabled.
 6. The delta is stored in the node's own config database, so it survives
    reboots.
+
+---
+
+## Screenshots
+
+The mesh layout in the Nokia web UI and mobile app:
+
+| Web UI | Mobile app |
+|---|---|
+| <img src="docs/images/network-map-web.png" alt="Nokia web UI network map" width="520"> | <img src="docs/images/network-map-mobile.png" alt="Nokia mobile app network map" width="210"> |
+
+The dashboard view (SSIDs redacted):
+
+<img src="docs/images/web-ui-overview.png" alt="Nokia web UI overview" width="820">
+
+Before the change, an iPhone connected to the target node reported
+**Wi-Fi 5 (802.11ac)**. SSID and IP addresses are redacted:
+
+<img src="docs/images/iphone-wifi5-before.png" alt="iPhone Wi-Fi details showing 802.11ac" width="280">
+
+Neighboring AP view before the fix. Rows for the reference node already
+show `ax`; rows for the target still show `ac`/`n`. SSIDs and MAC
+addresses are redacted; the `WiFi mode` column is what matters:
+
+<img src="docs/images/wifi-statistics-before-after.png" alt="Wi-Fi statistics before the fix" width="900">
+
+After applying the delta, all target radios report `ax` and their beacons
+contain `HE capabilities` (see [Verifying Wi-Fi 6](#verifying-wi-fi-6)).
 
 ---
 
@@ -524,7 +553,8 @@ placeholder with your own values.
 ├── README.md
 ├── LICENSE
 ├── docs/
-│   └── DEEP-DIVE.md          # investigation notes and protocol details
+│   ├── DEEP-DIVE.md          # investigation notes and protocol details
+│   └── images/               # sanitized screenshots used by this guide
 ├── examples/
 │   ├── ax_delta.cfg          # human-readable delta template
 │   └── verify_wifi6.sh       # beacon scan helper

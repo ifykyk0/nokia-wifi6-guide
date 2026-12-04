@@ -38,7 +38,7 @@ try {
     Copy-Item "tools\fake_acs.py", "tools\build_cfg_tar.py", "tools\wifi6tool.py" `
         -Destination (Join-Path $pkg "tools")
     Copy-Item "examples\*" -Destination (Join-Path $pkg "examples")
-    Copy-Item "docs\*" -Destination (Join-Path $pkg "docs")
+    Copy-Item "docs\*" -Destination (Join-Path $pkg "docs") -Recurse -Force
     Copy-Item "dist\wifi6tool.exe" -Destination $pkg
     Copy-Item "dist\wifi6tool.exe" -Destination (Join-Path $root "release")
 

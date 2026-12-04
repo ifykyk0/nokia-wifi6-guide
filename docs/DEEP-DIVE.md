@@ -109,6 +109,18 @@ showed `HE capabilities` on both bands:
 
 The change persisted across the reboot.
 
+## Evidence
+
+Neighboring AP view before the fix: the reference node's rows show `ax`,
+the target's rows show `ac`/`n` (SSIDs and MAC addresses redacted):
+
+![Neighboring AP view before the fix](images/wifi-statistics-before-after.png)
+
+An iPhone connected to the target showed Wi-Fi 5 (802.11ac) before the
+change (SSID and IP addresses redacted):
+
+![iPhone Wi-Fi 5 details](images/iphone-wifi5-before.png)
+
 ## Why the reference node was used
 
 The reference node had root access and the same firmware. It was used to:
