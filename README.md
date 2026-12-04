@@ -136,6 +136,23 @@ addresses are redacted; the `WiFi mode` column is what matters:
 
 <img src="docs/images/wifi-statistics-before-after.png" alt="Wi-Fi statistics before the fix" width="900">
 
+### Before and after on iPhone
+
+The same iPhone was used before and after the change. Both mesh nodes
+reported **Wi-Fi 5 (802.11ac)** before; after applying the delta the same
+nodes report **Wi-Fi 6 (802.11ax)**. SSIDs, IP addresses and router
+addresses are redacted.
+
+| Node | Before — Wi-Fi 5 | After — Wi-Fi 6 |
+|---|---|---|
+| Node A | <img src="docs/images/iphone-wifi5-node-a.png" alt="Node A before: Wi-Fi 5 (802.11ac)" width="220"> | <img src="docs/images/iphone-wifi6-node-a.png" alt="Node A after: Wi-Fi 6 (802.11ax)" width="220"> |
+| Node B | <img src="docs/images/iphone-wifi5-node-b.png" alt="Node B before: Wi-Fi 5 (802.11ac)" width="220"> | <img src="docs/images/iphone-wifi6-node-b.png" alt="Node B after: Wi-Fi 6 (802.11ax)" width="220"> |
+
+The neighboring AP view after the fix reports `ax` for every row. SSIDs
+and MAC addresses are redacted; the `WiFi mode` column is the point:
+
+<img src="docs/images/wifi-statistics-after.png" alt="Wi-Fi statistics after the fix: all rows show ax" width="900">
+
 After applying the delta, all target radios report `ax` and their beacons
 contain `HE capabilities` (see [Verifying Wi-Fi 6](#verifying-wi-fi-6)).
 

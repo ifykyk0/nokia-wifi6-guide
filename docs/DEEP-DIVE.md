@@ -121,6 +121,19 @@ change (SSID and IP addresses redacted):
 
 ![iPhone Wi-Fi 5 details](images/iphone-wifi5-before.png)
 
+The same iPhone reported Wi-Fi 6 on both nodes after the delta was
+applied (SSIDs, IP addresses and router addresses redacted):
+
+| Node | Before — Wi-Fi 5 | After — Wi-Fi 6 |
+|---|---|---|
+| Node A | <img src="images/iphone-wifi5-node-a.png" alt="Node A before: Wi-Fi 5" width="220"> | <img src="images/iphone-wifi6-node-a.png" alt="Node A after: Wi-Fi 6" width="220"> |
+| Node B | <img src="images/iphone-wifi5-node-b.png" alt="Node B before: Wi-Fi 5" width="220"> | <img src="images/iphone-wifi6-node-b.png" alt="Node B after: Wi-Fi 6" width="220"> |
+
+The neighboring AP view after the fix shows `ax` for every row (SSIDs
+and MAC addresses redacted):
+
+![Neighboring AP view after the fix](images/wifi-statistics-after.png)
+
 ## Why the reference node was used
 
 The reference node had root access and the same firmware. It was used to:
