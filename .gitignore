@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Tool output (may contain device data)
+acs_log.txt
+walk.txt
+uploaded_cfg.bin
+*.log
+*.bin
+*.tar
+
+# Local certificates/keys
+cert.pem
+key.pem
+*.key
+*.pem
+
+# Release staging
+release/
