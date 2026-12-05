@@ -593,6 +593,17 @@ powershell -ExecutionPolicy Bypass -File tools\build_release.ps1
 
 ---
 
+## Related repositories
+
+- **[nokia-aap321nk-wifi-optimization](https://github.com/ifykyk0/nokia-aap321nk-wifi-optimization)** -
+  read-only audit, measured Wi-Fi tuning (2.4 GHz/5 GHz, 160 MHz, band
+  steering), drift checks, and an optional Wi-Fi Calling (VoWiFi) over IPv6
+  fix with scripts and rollback.
+- **[nokia-wifi6-oneclick](https://github.com/ifykyk0/nokia-wifi6-oneclick)** -
+  one-command flow that wraps the TR-069 CFG method used in this guide.
+
+---
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
